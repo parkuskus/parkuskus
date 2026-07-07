@@ -18,11 +18,25 @@ I'm eager to learn and always chasing new challenges!
 
 ## More Projects
 
+
 - [DOM Traversal Visualizer (BFS & DFS)](https://github.com/parkuskus) — Go backend for tracing BFS/DFS through a DOM tree via CSS selectors, exposed via REST API, deployed on Azure with Docker Compose.
 - [Arion Language Compiler](https://github.com/parkuskus) — full C++17 compiler for a Pascal-based language: lexer, recursive descent parser, semantic analysis, and a P-machine interpreter.
+- [MAGI System: OSI Layer Network Simulator](https://github.com/parkuskus) — modular C++ simulator for OSI layers L2–L7; contributed the application layer (DHCP, DNS, HTTP servers, NAT/PAT, firewall).
 - [Health Insurance Claim Trend Forecasting](https://github.com/parkuskus) — ensemble forecasting (Bayesian + ARIMA + LSTM) for claim frequency, severity, and total cost.
 - [Football Score Prediction](https://github.com/parkuskus) — time series regression using LightGBM Poisson with chronological feature engineering.
 - [AirBnB Cost Prediction](https://github.com/parkuskus) — price regression using an XGBoost/CatBoost/LightGBM/RF/DL ensemble.
+- [Kalkulator Matriks dan Geometri (Algeo 1)](https://github.com/IRK-23/algeo1-kami-perintis-bukan-pewaris) — Java linear algebra solver covering SPL (Gauss, Gauss-Jordan, Cramer, Inverse), determinants, polynomial/Bezier interpolation, and regression.
+- [Battlecode 2026 Greedy Bots](https://github.com/parkuskus) — three greedy-algorithm bots (balanced, offensive, coverage-maximizing) for the Battlecode strategy game, built in Java/Gradle with a full LaTeX report.
+- [Nimonspoli](https://github.com/parkuskus) — feature-complete C++17 Monopoly-inspired board game with CLI/GUI modes, a bot player, save/load, and a transaction logger.
+- [OctoVox](https://github.com/parkuskus) — Go program for voxelizing 3D OBJ models via an octree (Divide and Conquer), with interactive 3D visualization and export.
+- [Ice Sliding Puzzle Solver](https://github.com/parkuskus) — C++ pathfinding solver using UCS, GBFS, and A* with multiple heuristics, plus an SFML-based GUI.
+- [Judol Detector](https://github.com/parkuskus) — TypeScript Chromium extension detecting online gambling content via KMP, Boyer-Moore, Aho-Corasick, fuzzy matching, and OCR.
+- [Queens Game Solver](https://github.com/parkuskus) — Java brute-force solver for LinkedIn's Queens puzzle with a JavaFX GUI and image-based board input.
+- [Subgroddit](https://github.com/parkuskus) — C-based CLI forum app inspired by Reddit, built with custom ADTs (graph, tree, linked list) for users, posts, comments, and voting.
+- [Proxivity](https://github.com/parkuskus/if2150-2025-k02-g02-proxivity) — JavaFX personal health tracker for food/activity logging, calorie targets, weekly trends, and PDF report export.
+- [RSA/AES DBMS Encryption](https://github.com/parkuskus/Makalah-Matdis-RSA_AES_Encryption) — Python GUI database system securing user data with a hybrid AES + RSA encryption scheme.
+- [Pokemon! (Prolog)](https://github.com/GAIB22/praktikum-if1221-logika-komputasional-epilogkuskus) — Prolog-based Pokemon game simulation with catching, battling, and a healing center system.
+- [Nimons Hospital!](https://github.com/Labpro-22/if1210-tubes-2025-k01-d) — C-based hospital administration system supporting patient, doctor, and manager workflows.
 
 ## Tech Stack
 
