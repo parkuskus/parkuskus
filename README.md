@@ -5,31 +5,31 @@ I'm eager to learn and always chasing new challenges!
 
 ## Top Projects
 
-- [Face Anti-Spoofing Detection](https://github.com/parkuskus) — 6-class face anti-spoofing classifier (DINOv3 ViT-Large, multi-sample dropout, focal loss, TTA) — **Finalist, DAC Find IT! 2026 (UGM)**.
-- [LLM Sentiment Analysis](https://github.com/parkuskus) — multilingual sentiment classifier across 6 LLM platforms (fine-tuned XLM-RoBERTa, combined loss, Stratified K-Fold) — **Best Coder, DAC PRS ITS 2025**.
+- [Face Anti-Spoofing Detection](https://github.com/parkuskus/Data-Science-Competition-Archive/tree/main/Face-Spoofing-Detection) — 6-class face anti-spoofing classifier (DINOv3 ViT-Large, multi-sample dropout, focal loss, TTA) — **Finalist, DAC Find IT! 2026 (UGM)**.
+- [LLM Sentiment Analysis](https://github.com/parkuskus/Data-Science-Competition-Archive/tree/main/LLM-Sentiment-Analysis) — multilingual sentiment classifier across 6 LLM platforms (fine-tuned XLM-RoBERTa, combined loss, Stratified K-Fold) — **Best Coder, DAC PRS ITS 2025**.
 - [CARVE: Content-Aware Image Retargeting](https://informatika.stei.itb.ac.id/~rinaldi.munir/Stmik/2025-2026/Makalah2026/13524061_Muhammad%20Aufar%20Rizqi%20Kusuma_The%20Invisible%20Cut_%20CARVE%20Framework%20for%20Content-Aware%20Image%20Retargeting%20Using%20Dynamic%20Programming.pdf) — original seam-carving framework combining gradient, local variance, and forward energy in a unified dynamic programming recurrence. Co-authored paper.
-- [Pothole Segmentation](https://github.com/parkuskus) — pixel-level road damage detection using MAnet (mit_b3 encoder), combined Dice/Tversky/Focal loss, and multi-scale TTA.
-- [Trip Label Prediction](https://github.com/parkuskus) — ride-hailing anomaly classifier (Safety, Navigation, Service, Fraud) using a two-stage LightGBM cascade with threshold tuning.
-- [Health Insurance Claim Trend Forecasting](https://github.com/parkuskus) — ensemble forecasting (Bayesian + ARIMA + LSTM) for claim frequency, severity, and total cost.
-- [Football Score Prediction](https://github.com/parkuskus) — time series regression using LightGBM Poisson with chronological feature engineering.
-- [Traditional Indonesian House Classification](https://github.com/parkuskus) — 5-class image classifier (ResNet50 fine-tune + TTA) for traditional Indonesian houses.
+- [Pothole Segmentation](https://github.com/parkuskus/Data-Science-Competition-Archive/tree/main/Pothole-Segmentation) — pixel-level road damage detection using MAnet (mit_b3 encoder), combined Dice/Tversky/Focal loss, and multi-scale TTA.
+- [Trip Label Prediction](https://github.com/parkuskus/Data-Science-Competition-Archive/tree/main/Trip-Label-Prediction-for-Ride-Hailing-Services) — ride-hailing anomaly classifier (Safety, Navigation, Service, Fraud) using a two-stage LightGBM cascade with threshold tuning.
+- [Health Insurance Claim Trend Forecasting](https://github.com/parkuskus/Data-Science-Competition-Archive/tree/main/Health-Insurance-Claim-Trend-Forecasting) — ensemble forecasting (Bayesian + ARIMA + LSTM) for claim frequency, severity, and total cost.
+- [Football Score Prediction](https://github.com/parkuskus/Data-Science-Competition-Archive/tree/main/Football-Score-Prediction) — time series regression using LightGBM Poisson with chronological feature engineering.
+- [Traditional Indonesian House Classification](https://github.com/parkuskus/Data-Science-Competition-Archive/tree/main/Traditional-House-Classification) — 5-class image classifier (ResNet50 fine-tune + TTA) for traditional Indonesian houses.
 - [Banana Republic Game](https://github.com/parkuskus) — desktop settlers-style strategy game (Java/JavaFX) with a plugin architecture for swappable map generators and bot strategies.
 - [MAGI System: OSI Layer Network Simulator](https://github.com/parkuskus) — modular C++ simulator for OSI layers L2–L7; contributed the application layer (DHCP, DNS, HTTP servers, NAT/PAT, firewall).
 - [SingularLib](https://github.com/parkuskus) — full-stack book discovery app with search powered by from-scratch linear algebra (TF-IDF + SVD/LSA for text, PCA for image similarity), no ML libraries.
 
 ## More Projects
-- [DOM Traversal Visualizer (BFS & DFS)](https://github.com/parkuskus) — Go backend for tracing BFS/DFS through a DOM tree via CSS selectors, exposed via REST API, deployed on Azure with Docker Compose.
-- [Arion Language Compiler](https://github.com/parkuskus) — full C++17 compiler for a Pascal-based language: lexer, recursive descent parser, semantic analysis, and a P-machine interpreter.
-- [AirBnB Cost Prediction](https://github.com/parkuskus) — price regression using an XGBoost/CatBoost/LightGBM/RF/DL ensemble.
+- [DOM Traversal Visualizer (BFS & DFS)](https://github.com/parkuskus/DOMTracer-BFS-DFS) — Go backend for tracing BFS/DFS through a DOM tree via CSS selectors, exposed via REST API, deployed on Azure with Docker Compose.
+- [Arion Language Compiler](https://github.com/parkuskus/Arion-Language-Compiler) — full C++17 compiler for a Pascal-based language: lexer, recursive descent parser, semantic analysis, and a P-machine interpreter.
+- [AirBnB Cost Prediction](https://github.com/parkuskus/Data-Science-Competition-Archive/tree/main/AirBnb-Cost-Prediction) — price regression using an XGBoost/CatBoost/LightGBM/RF/DL ensemble.
 - [Kalkulator Matriks dan Geometri (Algeo 1)](https://github.com/IRK-23/algeo1-kami-perintis-bukan-pewaris) — Java linear algebra solver covering SPL (Gauss, Gauss-Jordan, Cramer, Inverse), determinants, polynomial/Bezier interpolation, and regression.
-- [Battlecode 2026 Greedy Bots](https://github.com/parkuskus) — three greedy-algorithm bots (balanced, offensive, coverage-maximizing) for the Battlecode strategy game, built in Java/Gradle with a full LaTeX report.
-- [Nimonspoli](https://github.com/parkuskus) — feature-complete C++17 Monopoly-inspired board game with CLI/GUI modes, a bot player, save/load, and a transaction logger.
-- [OctoVox](https://github.com/parkuskus) — Go program for voxelizing 3D OBJ models via an octree (Divide and Conquer), with interactive 3D visualization and export.
-- [Ice Sliding Puzzle Solver](https://github.com/parkuskus) — C++ pathfinding solver using UCS, GBFS, and A* with multiple heuristics, plus an SFML-based GUI.
-- [Judol Detector](https://github.com/parkuskus) — TypeScript Chromium extension detecting online gambling content via KMP, Boyer-Moore, Aho-Corasick, fuzzy matching, and OCR.
-- [Queens Game Solver](https://github.com/parkuskus) — Java brute-force solver for LinkedIn's Queens puzzle with a JavaFX GUI and image-based board input.
-- [Subgroddit](https://github.com/parkuskus) — C-based CLI forum app inspired by Reddit, built with custom ADTs (graph, tree, linked list) for users, posts, comments, and voting.
-- [Proxivity](https://github.com/parkuskus/if2150-2025-k02-g02-proxivity) — JavaFX personal health tracker for food/activity logging, calorie targets, weekly trends, and PDF report export.
+- [Battlecode 2026 Greedy Bots](https://github.com/parkuskus/Battlecode-Greedy-Bots) — three greedy-algorithm bots (balanced, offensive, coverage-maximizing) for the Battlecode strategy game, built in Java/Gradle with a full LaTeX report.
+- [Nimonspoli](https://github.com/parkuskus/Monopoly-Game) — feature-complete C++17 Monopoly-inspired board game with CLI/GUI modes, a bot player, save/load, and a transaction logger.
+- [OctoVox](https://github.com/parkuskus/OctoVox) — Go program for voxelizing 3D OBJ models via an octree (Divide and Conquer), with interactive 3D visualization and export.
+- [Ice Sliding Puzzle Solver](https://github.com/parkuskus/Ice-Sliding-Puzzle-Solver) — C++ pathfinding solver using UCS, GBFS, and A* with multiple heuristics, plus an SFML-based GUI.
+- [Judol Detector](https://github.com/parkuskus/Judol-Detector) — TypeScript Chromium extension detecting online gambling content via KMP, Boyer-Moore, Aho-Corasick, fuzzy matching, and OCR.
+- [Queens Game Solver](https://github.com/parkuskus/Queens-LinkedIn-Game-Solver) — Java brute-force solver for LinkedIn's Queens puzzle with a JavaFX GUI and image-based board input.
+- [Subgroddit](https://github.com/parkuskus/Groddit) — C-based CLI forum app inspired by Reddit, built with custom ADTs (graph, tree, linked list) for users, posts, comments, and voting.
+- [Proxivity](https://github.com/parkuskus/Proxivity) — JavaFX personal health tracker for food/activity logging, calorie targets, weekly trends, and PDF report export.
 - [RSA/AES DBMS Encryption](https://github.com/parkuskus/Makalah-Matdis-RSA_AES_Encryption) — Python GUI database system securing user data with a hybrid AES + RSA encryption scheme.
 - [Pokemon! (Prolog)](https://github.com/GAIB22/praktikum-if1221-logika-komputasional-epilogkuskus) — Prolog-based Pokemon game simulation with catching, battling, and a healing center system.
 - [Nimons Hospital!](https://github.com/Labpro-22/if1210-tubes-2025-k01-d) — C-based hospital administration system supporting patient, doctor, and manager workflows.
