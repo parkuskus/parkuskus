@@ -10,20 +10,16 @@ I'm eager to learn and always chasing new challenges!
 - [CARVE: Content-Aware Image Retargeting](https://informatika.stei.itb.ac.id/~rinaldi.munir/Stmik/2025-2026/Makalah2026/13524061_Muhammad%20Aufar%20Rizqi%20Kusuma_The%20Invisible%20Cut_%20CARVE%20Framework%20for%20Content-Aware%20Image%20Retargeting%20Using%20Dynamic%20Programming.pdf) — original seam-carving framework combining gradient, local variance, and forward energy in a unified dynamic programming recurrence. Co-authored paper.
 - [Pothole Segmentation](https://github.com/parkuskus) — pixel-level road damage detection using MAnet (mit_b3 encoder), combined Dice/Tversky/Focal loss, and multi-scale TTA.
 - [Trip Label Prediction](https://github.com/parkuskus) — ride-hailing anomaly classifier (Safety, Navigation, Service, Fraud) using a two-stage LightGBM cascade with threshold tuning.
-- [SingularLib](https://github.com/parkuskus) — full-stack book discovery app with search powered by from-scratch linear algebra (TF-IDF + SVD/LSA for text, PCA for image similarity), no ML libraries.
+- [Health Insurance Claim Trend Forecasting](https://github.com/parkuskus) — ensemble forecasting (Bayesian + ARIMA + LSTM) for claim frequency, severity, and total cost.
+- [Football Score Prediction](https://github.com/parkuskus) — time series regression using LightGBM Poisson with chronological feature engineering.
 - [Traditional Indonesian House Classification](https://github.com/parkuskus) — 5-class image classifier (ResNet50 fine-tune + TTA) for traditional Indonesian houses.
 - [Banana Republic Game](https://github.com/parkuskus) — desktop settlers-style strategy game (Java/JavaFX) with a plugin architecture for swappable map generators and bot strategies.
 - [MAGI System: OSI Layer Network Simulator](https://github.com/parkuskus) — modular C++ simulator for OSI layers L2–L7; contributed the application layer (DHCP, DNS, HTTP servers, NAT/PAT, firewall).
-
+- [SingularLib](https://github.com/parkuskus) — full-stack book discovery app with search powered by from-scratch linear algebra (TF-IDF + SVD/LSA for text, PCA for image similarity), no ML libraries.
 
 ## More Projects
-
-
 - [DOM Traversal Visualizer (BFS & DFS)](https://github.com/parkuskus) — Go backend for tracing BFS/DFS through a DOM tree via CSS selectors, exposed via REST API, deployed on Azure with Docker Compose.
 - [Arion Language Compiler](https://github.com/parkuskus) — full C++17 compiler for a Pascal-based language: lexer, recursive descent parser, semantic analysis, and a P-machine interpreter.
-- [MAGI System: OSI Layer Network Simulator](https://github.com/parkuskus) — modular C++ simulator for OSI layers L2–L7; contributed the application layer (DHCP, DNS, HTTP servers, NAT/PAT, firewall).
-- [Health Insurance Claim Trend Forecasting](https://github.com/parkuskus) — ensemble forecasting (Bayesian + ARIMA + LSTM) for claim frequency, severity, and total cost.
-- [Football Score Prediction](https://github.com/parkuskus) — time series regression using LightGBM Poisson with chronological feature engineering.
 - [AirBnB Cost Prediction](https://github.com/parkuskus) — price regression using an XGBoost/CatBoost/LightGBM/RF/DL ensemble.
 - [Kalkulator Matriks dan Geometri (Algeo 1)](https://github.com/IRK-23/algeo1-kami-perintis-bukan-pewaris) — Java linear algebra solver covering SPL (Gauss, Gauss-Jordan, Cramer, Inverse), determinants, polynomial/Bezier interpolation, and regression.
 - [Battlecode 2026 Greedy Bots](https://github.com/parkuskus) — three greedy-algorithm bots (balanced, offensive, coverage-maximizing) for the Battlecode strategy game, built in Java/Gradle with a full LaTeX report.
