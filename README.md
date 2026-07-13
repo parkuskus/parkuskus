@@ -36,10 +36,10 @@ I'm eager to learn and always chasing new challenges!
 
 ## Tech Stack
 
-**ML/DL:** PyTorch, TensorFlow, Hugging Face Transformers, timm, segmentation-models-pytorch, scikit-learn, LightGBM
-**NLP/LLM:** XLM-RoBERTa, IndoBERT, Qwen, SHAP
-**Deployment:** FastAPI, Docker, Azure
-**Backend/Frontend:** PostgreSQL, React, Next.js, Go
+**ML/DL:** PyTorch, TensorFlow, Hugging Face Transformers, timm, segmentation-models-pytorch, scikit-learn, LightGBM <br>
+**NLP/LLM:** XLM-RoBERTa, IndoBERT, Qwen, SHAP <br>
+**Deployment:** FastAPI, Docker, Azure <br>
+**Backend/Frontend:** PostgreSQL, React, Next.js, Go <br>
 
 
 ## Connect
