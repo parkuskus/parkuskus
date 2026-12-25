@@ -42,11 +42,11 @@ I'm eager to learn and always chasing new challenges!
 
 ## Tech Stack
 
-**ML/DL:** PyTorch, TensorFlow, Hugging Face Transformers, timm, segmentation-models-pytorch, scikit-learn, LightGBM <br>
-**NLP/LLM:** XLM-RoBERTa, IndoBERT, Qwen, SHAP <br>
-**Deployment:** FastAPI, Docker, Azure <br>
-**Backend/Frontend:** PostgreSQL, React, Next.js, Go <br>
-
+**Languages:** Python, TypeScript, JavaScript, Go, C, C++, Java, Haskell, SQL <br>
+**Frontend:** React, Next.js, Tailwind CSS <br>
+**Backend & Cloud:** FastAPI, PostgreSQL, Drizzle ORM, Node.js, Docker, Vercel, Firebase, Supabase <br>
+**AI/ML:** PyTorch, TensorFlow/Keras, Scikit-learn, Hugging Face Transformers, RAG, Prompt Engineering, LLM Evaluation, OpenRouter <br>
+**Others:** Git, Linux, REST API, CI/CD, Microsoft Azure, Cloudflare, Dexie, Amazon Web Services <br>
 
 ## Connect
 
