@@ -5,6 +5,7 @@ I'm eager to learn and always chasing new challenges!
 
 ## Top Projects
 - [SIAGA Bunda](https://github.com/riset-poltekkes-bandung/SIAGA-Bunda) — offline-first PWA (React 19, TypeScript, Dexie, Supabase) for pregnancy, postpartum, lactation, and newborn health screening, featuring **KIRA**, a RAG-powered AI chatbot built with hybrid `pgvector` retrieval (vector + keyword) and streaming LLM responses via OpenRouter on Supabase Edge Functions — **2026 PDUPT Research Project, Poltekkes Kemenkes Bandung**.
+- [Credit Score Indonesia](https://github.com/parkuskus/Credit-Score-Indonesia) — explainable credit risk scoring research & POJK 29/2024 compliant FastAPI + React PoC for Indonesia.
 - [MAESTRO: MineToday 2026](https://github.com/parkuskus/ITToday-Minetoday-2026-technical) — personalized learning-module ranking pipeline combining LightGBM ListMLE, XGBoost pairwise, CatBoost, Ridge, per-module regressors, and two-stage stacking (OOF NDCG@5: 0.713) — **1st Place, MineToday 2026 (ITToday)**.
 - [D-RIVER & Headline Matching (IFEST DAC 2026)](https://github.com/parkuskus/IFEST-DAC-2026-technical) — from-scratch GRU cross-encoder + GBDT ensemble for headline matching, and LightGBM + RealMLP ensemble for watershed water-stress prediction — **1st Place, IFEST DAC 2026**.
 - [GARUDA: Indonesian Financial Sentiment Analysis](https://github.com/parkuskus/SMILE-SPSS-BINUS-technical) — fine-tuned IndoBERT Large, XLM-R, Twitter XLM-R, TF-IDF SVC, and gated pseudo-labeling distillation (Macro F1: 0.8670) — **1st Place, SMILE SPSS 2026 (BINUS)**.
