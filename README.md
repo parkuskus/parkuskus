@@ -10,6 +10,10 @@ I'm eager to learn and always chasing new challenges!
 - [DynamiteDB](https://github.com/parkuskus/dynamitedb) — relational mini-DBMS in Java with modular Query Processor, Query Optimizer, Storage Manager, Concurrency Control Manager, and Failure Recovery Manager (Checkpoint owner) built over shared contracts.
 - [Face Anti-Spoofing Detection](https://github.com/parkuskus/Data-Science-Competition-Archive/tree/main/Face-Spoofing-Detection) — 6-class face anti-spoofing classifier (DINOv3 ViT-Large, multi-sample dropout, focal loss, TTA) — **Finalist, DAC Find IT! 2026 (UGM)**.
 - [LLM Sentiment Analysis](https://github.com/parkuskus/Data-Science-Competition-Archive/tree/main/LLM-Sentiment-Analysis) — multilingual sentiment classifier across 6 LLM platforms (fine-tuned XLM-RoBERTa, combined loss, Stratified K-Fold) — **Best Coder, DAC PRS ITS 2025**.
+- [MAGI System: OSI Layer Network Simulator](https://github.com/parkuskus) — modular C++ simulator for OSI layers L2–L7; contributed the application layer (DHCP, DNS, HTTP servers, NAT/PAT, firewall).
+- [SingularLib](https://github.com/parkuskus) — full-stack book discovery app with search powered by from-scratch linear algebra (TF-IDF + SVD/LSA for text, PCA for image similarity), no ML libraries.
+
+## More Projects
 - [CARVE: Content-Aware Image Retargeting](https://informatika.stei.itb.ac.id/~rinaldi.munir/Stmik/2025-2026/Makalah2026/13524061_Muhammad%20Aufar%20Rizqi%20Kusuma_The%20Invisible%20Cut_%20CARVE%20Framework%20for%20Content-Aware%20Image%20Retargeting%20Using%20Dynamic%20Programming.pdf) — original seam-carving framework combining gradient, local variance, and forward energy in a unified dynamic programming recurrence. Co-authored paper.
 - [Pothole Segmentation](https://github.com/parkuskus/Data-Science-Competition-Archive/tree/main/Pothole-Segmentation) — pixel-level road damage detection using MAnet (mit_b3 encoder), combined Dice/Tversky/Focal loss, and multi-scale TTA.
 - [Trip Label Prediction](https://github.com/parkuskus/Data-Science-Competition-Archive/tree/main/Trip-Label-Prediction-for-Ride-Hailing-Services) — ride-hailing anomaly classifier (Safety, Navigation, Service, Fraud) using a two-stage LightGBM cascade with threshold tuning.
@@ -17,10 +21,6 @@ I'm eager to learn and always chasing new challenges!
 - [Football Score Prediction](https://github.com/parkuskus/Data-Science-Competition-Archive/tree/main/Football-Score-Prediction) — time series regression using LightGBM Poisson with chronological feature engineering.
 - [Traditional Indonesian House Classification](https://github.com/parkuskus/Data-Science-Competition-Archive/tree/main/Traditional-House-Classification) — 5-class image classifier (ResNet50 fine-tune + TTA) for traditional Indonesian houses.
 - [Banana Republic Game](https://github.com/parkuskus) — desktop settlers-style strategy game (Java/JavaFX) with a plugin architecture for swappable map generators and bot strategies.
-- [MAGI System: OSI Layer Network Simulator](https://github.com/parkuskus) — modular C++ simulator for OSI layers L2–L7; contributed the application layer (DHCP, DNS, HTTP servers, NAT/PAT, firewall).
-- [SingularLib](https://github.com/parkuskus) — full-stack book discovery app with search powered by from-scratch linear algebra (TF-IDF + SVD/LSA for text, PCA for image similarity), no ML libraries.
-
-## More Projects
 - [FiveAgents: Booking Cancellation Classification](https://github.com/parkuskus/IF3170_G03_FiveAgents) — from-scratch Python classifiers (KNN, DTL ID3/C4.5/CART, Logistic Regression, SVM, Naive Bayes & KDBC) benchmarked against scikit-learn.
 - [ThreeAgents: 3D Container Loading Optimization](https://github.com/parkuskus/IF3170_G11_ThreeAgents) — local search optimization using Hill-Climbing (4 variants), Simulated Annealing, and Genetic Algorithm with multi-truck fleet benchmarks and a web visualizer.
 - [Datavidia Panoptic Dataset](https://github.com/parkuskus/Datavidia-Panoptic-Dataset) — campus asset mapping dataset and panoptic segmentation pipeline (19 classes, 5 superclasses, COCO RLE encoding, evaluated by Panoptic Quality).
