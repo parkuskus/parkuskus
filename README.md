@@ -5,6 +5,11 @@ I'm eager to learn and always chasing new challenges!
 
 ## Top Projects
 
+- [MAESTRO: MineToday 2026](https://github.com/parkuskus/ITToday-Minetoday-2026-technical) — personalized learning-module ranking pipeline combining LightGBM ListMLE, XGBoost pairwise, CatBoost, Ridge, per-module regressors, and two-stage stacking (OOF NDCG@5: 0.713) — **1st Place, MineToday 2026 (ITToday)**.
+- [D-RIVER & Headline Matching (IFEST DAC 2026)](https://github.com/parkuskus/IFEST-DAC-2026-technical) — from-scratch GRU cross-encoder + GBDT ensemble for headline matching, and LightGBM + RealMLP ensemble for watershed water-stress prediction — **1st Place, IFEST DAC 2026**.
+- [GARUDA: Indonesian Financial Sentiment Analysis](https://github.com/parkuskus/SMILE-SPSS-BINUS-technical) — fine-tuned IndoBERT Large, XLM-R, Twitter XLM-R, TF-IDF SVC, and gated pseudo-labeling distillation (Macro F1: 0.8670) — **1st Place, SMILE SPSS 2026 (BINUS)**.
+- [DynamiteDB](https://github.com/parkuskus/dynamitedb) — relational mini-DBMS in Java with modular Query Processor, Query Optimizer, Storage Manager, Concurrency Control Manager, and Failure Recovery Manager (Checkpoint owner) built over shared contracts.
+
 - [Face Anti-Spoofing Detection](https://github.com/parkuskus/Data-Science-Competition-Archive/tree/main/Face-Spoofing-Detection) — 6-class face anti-spoofing classifier (DINOv3 ViT-Large, multi-sample dropout, focal loss, TTA) — **Finalist, DAC Find IT! 2026 (UGM)**.
 - [LLM Sentiment Analysis](https://github.com/parkuskus/Data-Science-Competition-Archive/tree/main/LLM-Sentiment-Analysis) — multilingual sentiment classifier across 6 LLM platforms (fine-tuned XLM-RoBERTa, combined loss, Stratified K-Fold) — **Best Coder, DAC PRS ITS 2025**.
 - [CARVE: Content-Aware Image Retargeting](https://informatika.stei.itb.ac.id/~rinaldi.munir/Stmik/2025-2026/Makalah2026/13524061_Muhammad%20Aufar%20Rizqi%20Kusuma_The%20Invisible%20Cut_%20CARVE%20Framework%20for%20Content-Aware%20Image%20Retargeting%20Using%20Dynamic%20Programming.pdf) — original seam-carving framework combining gradient, local variance, and forward energy in a unified dynamic programming recurrence. Co-authored paper.
@@ -18,7 +23,10 @@ I'm eager to learn and always chasing new challenges!
 - [SingularLib](https://github.com/parkuskus) — full-stack book discovery app with search powered by from-scratch linear algebra (TF-IDF + SVD/LSA for text, PCA for image similarity), no ML libraries.
 
 ## More Projects
-- [DOM Traversal Visualizer (BFS & DFS)](https://github.com/parkuskus/DOMTracer-BFS-DFS) — Go backend for tracing BFS/DFS through a DOM tree via CSS selectors, exposed via REST API, deployed on Azure with Docker Compose.
+
+- [FiveAgents: Booking Cancellation Classification](https://github.com/parkuskus/IF3170_G03_FiveAgents) — from-scratch Python classifiers (KNN, DTL ID3/C4.5/CART, Logistic Regression, SVM, Naive Bayes & KDBC) benchmarked against scikit-learn.
+- [ThreeAgents: 3D Container Loading Optimization](https://github.com/parkuskus/IF3170_G11_ThreeAgents) — local search optimization using Hill-Climbing (4 variants), Simulated Annealing, and Genetic Algorithm with multi-truck fleet benchmarks and a web visualizer.
+- [Datavidia Panoptic Dataset](https://github.com/parkuskus/Datavidia-Panoptic-Dataset) — campus asset mapping dataset and panoptic segmentation pipeline (19 classes, 5 superclasses, COCO RLE encoding, evaluated by Panoptic Quality).- [DOM Traversal Visualizer (BFS & DFS)](https://github.com/parkuskus/DOMTracer-BFS-DFS) — Go backend for tracing BFS/DFS through a DOM tree via CSS selectors, exposed via REST API, deployed on Azure with Docker Compose.
 - [Arion Language Compiler](https://github.com/parkuskus/Arion-Language-Compiler) — full C++17 compiler for a Pascal-based language: lexer, recursive descent parser, semantic analysis, and a P-machine interpreter.
 - [AirBnB Cost Prediction](https://github.com/parkuskus/Data-Science-Competition-Archive/tree/main/AirBnb-Cost-Prediction) — price regression using an XGBoost/CatBoost/LightGBM/RF/DL ensemble.
 - [Kalkulator Matriks dan Geometri (Algeo 1)](https://github.com/IRK-23/algeo1-kami-perintis-bukan-pewaris) — Java linear algebra solver covering SPL (Gauss, Gauss-Jordan, Cramer, Inverse), determinants, polynomial/Bezier interpolation, and regression.
